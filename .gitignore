@@ -1,0 +1,14 @@
+# Build outputs
+**/target/
+*.jar
+*.war
+
+# IntelliJ IDEA
+**/.idea/
+**/*.iml
+*.iws
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
